@@ -1,0 +1,4 @@
+| Day 97 | Said the range tells you "one plot is odd" | A range only says the extremes are far apart; look at the values or use IQR | Never quote a range alone |
+| Day 97 | Report said "25 to 43 times as high as the other datasets" with no scope | State the n >= 10 sieve and the numbers (2.4 to 4.2); a group of one cannot set a range | Add scope to every comparison |
+| Day 97 | Listed peat and lab method as open causes after testing them; used "Simpson's Paradox" for a hidden (not reversed) trend | Report tested explanations as tested; do not borrow a term unless it fits exactly | Re-read the report against the case study |
+| Day 97 | "normal", "showing", "real", "true" slipped back in (4th time) | Scan for shows, proves, drives, normal, real, true before sending | Make this scan the last step of every report |
