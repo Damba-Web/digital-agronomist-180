@@ -313,3 +313,27 @@ def cleaning_report(df, columns, key="layer_id"):
         })
 
     return pd.DataFrame(rows)
+
+
+def corr_table(df, target, cols):
+    """
+    Calculates correlation pairs for a target column against a list of other columns.
+
+    Args:
+        df: The pandas DataFrame (the table).
+        target: The single column name (string) to compare against (e.g., "orgc").
+        cols: A list of column names to compare with the target (e.g., ["ph", "clay"]).
+
+    Returns:
+        A DataFrame with columns: 'with' (the comparison col), 'n_pairs', 'pearson', and 'spearman'.
+    """
+    rows = []
+    for col in cols:
+        pair = df[[target, col]].dropna()
+        rows.append({
+            "with": col,
+            "n_pairs": len(pair),
+            "pearson": round(pair[target].corr(pair[col]), 2),
+            "spearman": round(pair[target].corr(pair[col], method="spearman"), 2),
+        })
+    return pd.DataFrame(rows)
