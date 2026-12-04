@@ -2,3 +2,6 @@
 | Day 97 | Report said "25 to 43 times as high as the other datasets" with no scope | State the n >= 10 sieve and the numbers (2.4 to 4.2); a group of one cannot set a range | Add scope to every comparison |
 | Day 97 | Listed peat and lab method as open causes after testing them; used "Simpson's Paradox" for a hidden (not reversed) trend | Report tested explanations as tested; do not borrow a term unless it fits exactly | Re-read the report against the case study |
 | Day 97 | "normal", "showing", "real", "true" slipped back in (4th time) | Scan for shows, proves, drives, normal, real, true before sending | Make this scan the last step of every report |
+| Day 98 | Q3: did not name which pair to report; Q5: dropped the number, group and scope | Mean/SD or median/IQR must be named; every Rung 1 sentence needs number, comparison and scope | Use the template: group, number, comparison, n, scope |
+| Day 98 | Teach-back left out negative correlation; check question mixed "hidden factor" with "wrong direction" | Correlation includes one-up-one-down; name which of the 3 reasons applies | Teach all three reasons: hidden factor, wrong direction, chance |
+| Day 98 | Skipped the written prediction (twice) | Predict first, then answer | Start every answer with "Prediction:" |
