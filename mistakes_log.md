@@ -5,3 +5,6 @@
 | Day 98 | Q3: did not name which pair to report; Q5: dropped the number, group and scope | Mean/SD or median/IQR must be named; every Rung 1 sentence needs number, comparison and scope | Use the template: group, number, comparison, n, scope |
 | Day 98 | Teach-back left out negative correlation; check question mixed "hidden factor" with "wrong direction" | Correlation includes one-up-one-down; name which of the 3 reasons applies | Teach all three reasons: hidden factor, wrong direction, chance |
 | Day 98 | Skipped the written prediction (twice) | Predict first, then answer | Start every answer with "Prediction:" |
+| Day 99 | Predicted bins=12 would show the cluster's shape; it gave only 2 bars (14 and 4) | Outliers stretch the range, so equal bins get too wide for the main group; fit my own edges | Choose bin width for the main group, try more than one setting |
+| Day 99 | Said one hump in the all-layers chart; there were two (the second is GH-GhaSP) | Two groups mixed in one histogram can look like two humps | Check by group before trusting a pooled picture |
+| Day 99 | Wrote "normal plots" for layers from the other datasets | A plot is a field, a layer is a row; "normal" is a judgement word | Say "layers from the other datasets" |
