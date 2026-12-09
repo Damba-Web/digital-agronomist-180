@@ -8,3 +8,7 @@
 | Day 99 | Predicted bins=12 would show the cluster's shape; it gave only 2 bars (14 and 4) | Outliers stretch the range, so equal bins get too wide for the main group; fit my own edges | Choose bin width for the main group, try more than one setting |
 | Day 99 | Said one hump in the all-layers chart; there were two (the second is GH-GhaSP) | Two groups mixed in one histogram can look like two humps | Check by group before trusting a pooled picture |
 | Day 99 | Wrote "normal plots" for layers from the other datasets | A plot is a field, a layer is a row; "normal" is a judgement word | Say "layers from the other datasets" |
+| Day 100 | Predicted GH-GhaSP's layers would sit in the middle depth bands, using the depth of the flagged layers only | A subset (144 flagged layers) is not the whole group (935); match the group in the evidence to the group in the question | Check which group a number describes before predicting |
+| Day 100 | Said GH-GhaSP's organic_surface flag "pushes against" peat | The flag is False for every layer in every dataset; it may be unfilled, and absence of a flag is not evidence of absence | Call it a weak clue and note it as a limitation |
+| Day 100 | Predicted no region column; there is one (but it holds one value) | Read the printed column list before predicting what a table contains | List the columns first |
+| Day 100 | Wrote "normal soil carbon" again | Say "carbon in the other datasets" | Judgement-word scan before sending |
