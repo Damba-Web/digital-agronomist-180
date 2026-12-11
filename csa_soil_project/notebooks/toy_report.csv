@@ -1,0 +1,4 @@
+check,result,action
+Duplicate ids,1,"investigate; same id, different values"
+Missing pH,1,"keep, leave empty"
+pH above 14,1,"flag; impossible value, check the source"

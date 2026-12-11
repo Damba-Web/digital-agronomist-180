@@ -32,3 +32,6 @@ To reproduce this, you need a local PostgreSQL copy of the WoSIS Ghana tables, a
 
 ## Source and licence
 Source: WoSIS (ISRIC). WoSIS data is licensed per row (CC BY and CC BY-NC variants), so attribution is required, and non-commercial limits apply to some rows. No raw data is stored in this repository.
+
+## Findings so far
+- Day 101: in the 499 layers with clay and carbon, the pooled Spearman is -0.06 (flat). Within depth groups it is positive: +0.33 (topsoil) and +0.28 (deeper). Depth may mask the pattern.
