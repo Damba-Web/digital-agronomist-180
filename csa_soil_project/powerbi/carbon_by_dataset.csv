@@ -1,0 +1,6 @@
+dataset_id,n,median,enough_layers
+AF-AfSP,722,4.2,True
+GH-GhaSP,935,103.4,True
+WD-ISIS,19,2.4,True
+WD-NWAFU-SCS,1,1.8,False
+WD-WISE,79,3.2,True
