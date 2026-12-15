@@ -12,3 +12,13 @@
 | Day 100 | Said GH-GhaSP's organic_surface flag "pushes against" peat | The flag is False for every layer in every dataset; it may be unfilled, and absence of a flag is not evidence of absence | Call it a weak clue and note it as a limitation |
 | Day 100 | Predicted no region column; there is one (but it holds one value) | Read the printed column list before predicting what a table contains | List the columns first |
 | Day 100 | Wrote "normal soil carbon" again | Say "carbon in the other datasets" | Judgement-word scan before sending |
+| 101 | Wrote "modest", "because" and "effect of depth" in a caption | Judgement word with no yardstick; cause stated for an untested idea; causal word | Use numbers; "may be because"; "role of depth" |
+| 101 | Predicted a hidden trend in AF-AfSP, the biggest group | A group that is 81% of the data sets the pooled number | Check group sizes first |
+| 102 | Explained a tall box by the number of layers | Box height depends on spread, not n | Compare IQRs |
+| 102 | Read the median as the top of the box | Box = Q1 to Q3; the median is the line inside | Name the parts |
+| 102 | Judged "highest share of dots" by how long the column looked | Share = dots / n | Compute it |
+| 102 | Dot-count code gave 93% outliers | (your one-line answer here: what was wrong in your first loop) | Compare code with the picture; print pieces on a small group |
+| 102 | Chart title said n=1756 but boxes held 1755 | One layer left out silently | Build the title from the plotted data; say what is left out |
+| 102/103 | Pasted old predictions; left out printed numbers | Habit slip | Write new predictions; send the outputs with them |
+| 103 | Same colours with two meanings on one page | Orange = GH-GhaSP in panels 1 and 5, orange = deeper in panel 4 | One colour, one meaning |
+| Power BI | Total row summed medians (113.20) | Σ column is summed by default; medians do not add | Turn off Totals |
