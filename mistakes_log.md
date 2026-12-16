@@ -22,3 +22,5 @@
 | 102/103 | Pasted old predictions; left out printed numbers | Habit slip | Write new predictions; send the outputs with them |
 | 103 | Same colours with two meanings on one page | Orange = GH-GhaSP in panels 1 and 5, orange = deeper in panel 4 | One colour, one meaning |
 | Power BI | Total row summed medians (113.20) | Σ column is summed by default; medians do not add | Turn off Totals |
+- Used "about" and gave only part of the numbers (Figure 2). Fix: exact printed values for every group shown.
+- Stated a mechanism as fact ("the pooled value hides this because"). Fix: "may hide this because", and keep the scope (AF-GhaSP).

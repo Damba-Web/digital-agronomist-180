@@ -29,3 +29,4 @@
 | 102 | Boxplot | Dots are relative to their own group's box and mean "check", not "error". Log ruler for datasets on very different scales. Share of dots = dots / n. |
 | 103 | Five-chart summary page | 3x2 grid. Stand-ins noted on the page. SOC vs pH weakly negative in both groups (Spearman -0.26 other, -0.17 GH-GhaSP). One colour, one meaning. |
 | Side track | Power BI session 1 | CSV from Python, two charts with own axes, slicer on enough_layers, table with n. Σ default sums a column; do not sum medians. (Not counted in the 180 days.) |
+| 104 | Figure captions | `reports/figure_captions.md` (5 captions) | Day 104 Step 1–6: passed | Wrote 5 captions (scope, exact numbers, agricultural meaning, limit, source). Used a word scanner (`re` + watchlist) to flag suspicious words; judged each hit (e.g., "Higher"/"lower" = OK as directional comparisons). Checked every number against printed outputs; ensured all captions end with the WoSIS source line. |
