@@ -1,6 +1,6 @@
 # Real Data Dictionary — WoSIS Ghana Organic Carbon
 
-Source file: WoSIS orgc file (Ghana subset)
+Source file: WoSIS orgc file (Ghana subset), WoSIS snapshot December 2023 (ISRIC), DOI: https://doi.org/10.17027/isric-wdc-rgkv-d111
 Rows: 1,756 soil layers from 318 profiles
 Target: `value_avg`
 

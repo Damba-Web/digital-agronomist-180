@@ -1,11 +1,11 @@
 # Figure captions (Day 104)
 Data: WoSIS snapshot, December 2023. Carbon = organic carbon (orgc), g/kg.
 
-## Figure 1. SOC distribution (Figures/soc_distribution.png)
+## Figure 1. SOC distribution (Figures/day_99_orgc_log_histogram.png)
 
 **Figure 1.** Distribution of organic carbon (g/kg) on a log scale for 1,756 soil layers from Ghana: other datasets (n = 821) and GH-GhaSP (n = 935). Other datasets have a median of 4.0 g/kg (IQR 6.4), while GH-GhaSP has a median of 103.4 g/kg (IQR 89.3). On the log ruler the two groups form separate humps with a small overlap around 20 to 60 g/kg, and all 144 layers above 200 g/kg belong to GH-GhaSP. Values in the other datasets below 10 g/kg may be typical of many tropical mineral soils, whereas if GH-GhaSP's values are correct, those soils hold 25 to 43 times more carbon than the other datasets, so a carbon-stock estimate for Ghana would depend heavily on which dataset is used. The peat and lab-method explanations were tested and not supported; the cause of the gap remains unknown, and a unit or recording problem is possible but unconfirmed. Because the histogram pools all depths and counts layers rather than sites, it cannot tell which dataset is correct. Data: WoSIS snapshot, December 2023.
 
-## Figure 2. SOC by depth band (Figures/soc_by_depth.png)
+## Figure 2. SOC by depth band (Figures/day_100_soc_by_depth.png)
 
 **Figure 2.** Median organic carbon (g/kg) by depth band (0–20, 20–50, 50–100, 100+ cm) for 819 layers from the datasets other than GH-GhaSP (linear scale; 2 layers fall outside the bands). This chart stands in for the curriculum's "SOC by land use", because the data has no land-use column. Median carbon falls from 9.2 (n = 354), 3.5 (n = 200), 2.3 (n = 155) to 1.3 (n = 110) g/kg. This pattern is consistent with carbon being concentrated near the surface, where roots, crop residues and manure enter the soil, and where tillage and erosion remove it first — so topsoil management may matter most for retaining carbon. However, these are observational layers, not experimental plots, so the pattern cannot be attributed to depth alone; layers from the same soil profile are not independent, so the 819 layers are not 819 separate sites; and GH-GhaSP is excluded because its carbon is on a different scale. Data: WoSIS snapshot, December 2023.
 
