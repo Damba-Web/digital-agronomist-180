@@ -32,3 +32,4 @@
 | 104 | Figure captions | `reports/figure_captions.md` (5 captions) | Day 104 Step 1–6: passed | Wrote 5 captions (scope, exact numbers, agricultural meaning, limit, source). Used a word scanner (`re` + watchlist) to flag suspicious words; judged each hit (e.g., "Higher"/"lower" = OK as directional comparisons). Checked every number against printed outputs; ensured all captions end with the WoSIS source line. |
 | 105 | Phase 4 review | 8 outputs checked; cleaned dataset (data_clean/wosis_ghana_clean.csv, 1,756 x 17) with README; assessment passed 5/5 (Reports/phase_4_assessment.md); cheat sheet merged | Phase 4 complete |
 | 106 | Enable PostGIS | PostGIS 3.7.0 enabled in wosis_project (CREATE EXTENSION IF NOT EXISTS); switched to the agro environment; all imports work |
+| 107 | Geometry concept | Point, line, polygon (vector) and raster; EPSG:4326 (degrees) vs EPSG:32630 (metres); SRID; ST_MakePoint(lon, lat) order trap | notes/day_107_geometry_note.md |
