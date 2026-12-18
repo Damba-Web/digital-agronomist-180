@@ -26,3 +26,4 @@
 - Stated a mechanism as fact ("the pooled value hides this because"). Fix: "may hide this because", and keep the scope (AF-GhaSP).
 - Merge created profile_id_x and profile_id_y because both tables had profile_id. The shape check still passed. Fix: before a merge, only the key may be shared; after a merge, check column names for _x/_y and use an assert.
 Misspelled EXTENSION as EXTENTION, and sent predictions without noticing the output disagreed. Fix: read the result panel after each line; compare output with prediction before moving on.
+- Predicted exactly 318 locations without naming what could break it; there were 290. Fix: for every prediction, name at least one reason it could be wrong (fewer if profiles share coordinates, more if a profile has inconsistent coordinates).

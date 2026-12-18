@@ -33,3 +33,4 @@
 | 105 | Phase 4 review | 8 outputs checked; cleaned dataset (data_clean/wosis_ghana_clean.csv, 1,756 x 17) with README; assessment passed 5/5 (Reports/phase_4_assessment.md); cheat sheet merged | Phase 4 complete |
 | 106 | Enable PostGIS | PostGIS 3.7.0 enabled in wosis_project (CREATE EXTENSION IF NOT EXISTS); switched to the agro environment; all imports work |
 | 107 | Geometry concept | Point, line, polygon (vector) and raster; EPSG:4326 (degrees) vs EPSG:32630 (metres); SRID; ST_MakePoint(lon, lat) order trap | notes/day_107_geometry_note.md |
+| 108 | Coordinates to points | `ghana_profiles` table, one row per profile, `geom` from `ST_MakePoint(lon, lat)`; SRID 0 (set on Day 109); 318 profiles at 290 exact locations, 12 mixed-dataset shared locations, none with GH-GhaSP | `csa_soil_project/sql/day_108_make_points.sql` | Checked Ghana box; built points; found 21 shared locations and near-duplicate coords; GH-GhaSP shares no location |

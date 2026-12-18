@@ -35,3 +35,5 @@ Source: WoSIS (ISRIC). WoSIS data is licensed per row (CC BY and CC BY-NC varian
 
 ## Findings so far
 - Day 101: in the 499 layers with clay and carbon, the pooled Spearman is -0.06 (flat). Within depth groups it is positive: +0.33 (topsoil) and +0.28 (deeper). Depth may mask the pattern.
+
+- **Shared and near-duplicate locations:** 318 profiles sit at 290 exact locations; 21 locations hold 2–4 profiles, 12 of them mixing AF-AfSP with WD-WISE or WD-ISIS (consistent with the same pit appearing in more than one compilation; not proven). Some coordinates differ only in rounding (−1.66667 vs −1.666667), so the true number of distinct places is below 290. No GH-GhaSP profile shares a location with another dataset, so a same-pit carbon comparison for GH-GhaSP is not possible here.
