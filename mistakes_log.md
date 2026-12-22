@@ -27,3 +27,6 @@
 - Merge created profile_id_x and profile_id_y because both tables had profile_id. The shape check still passed. Fix: before a merge, only the key may be shared; after a merge, check column names for _x/_y and use an assert.
 Misspelled EXTENSION as EXTENTION, and sent predictions without noticing the output disagreed. Fix: read the result panel after each line; compare output with prediction before moving on.
 - Predicted exactly 318 locations without naming what could break it; there were 290. Fix: for every prediction, name at least one reason it could be wrong (fewer if profiles share coordinates, more if a profile has inconsistent coordinates).
+
+- Assumed (from the earlier description) that a typed geometry column refuses SRID 0. It does not — PostGIS fills in the column SRID for "unknown" (SRID 0), and refuses only a conflicting SRID (e.g. 3857) or a wrong shape (LineString). Fix: test a guard against the real database; don't trust a description of it.
+- Test row (profile_id 999999) was inserted and had to be deleted. Fix: after every "guard test" that inserts a fake row, delete it by profile_id immediately and re-check COUNT(*).
