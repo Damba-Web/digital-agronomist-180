@@ -4,7 +4,7 @@
 -- Table:    ghana_regions (16 regions)
 -- File:     data_boundaries/ghana_regions_2026.geojson
 -- Source:   geoBoundaries (geoboundaries.org), Ghana ADM1, year 2026
--- Original source and licence: [ADD: copy from "Source & metadata"]
+-- Original source and licence:  Original source and licence: World Bank Official Boundaries (WB-GAD), CC BY 4.0
 -- ============================================================
 --
 -- THE PROBLEM
