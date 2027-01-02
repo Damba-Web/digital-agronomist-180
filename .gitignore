@@ -8,3 +8,4 @@ __pycache__/
 .ipynb_checkpoints/
 csa_soil_project/notebooks/scratch/
 ~$*
+Claude outputs/

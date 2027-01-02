@@ -9,3 +9,4 @@ db_config.py
 # Jupyter and Python junk
 .ipynb_checkpoints/
 __pycache__/
+Claude outputs/
